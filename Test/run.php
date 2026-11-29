@@ -205,6 +205,7 @@ require __DIR__ . '/template-tests.php';
 require __DIR__ . '/catalogue-tests.php';
 require __DIR__ . '/market-tests.php';
 require __DIR__ . '/admin-tests.php';
+require __DIR__ . '/registration-tests.php';
 
 $failures = 0;
 foreach ($tests as $name => $test) {

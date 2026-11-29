@@ -7,7 +7,13 @@
         "magento2",
         "automotive",
         "garage",
-        "vehicles"
+        "vehicles",
+        "vehicle-fitment",
+        "customer-garage",
+        "magento-open-source",
+        "adobe-commerce",
+        "uk-vehicles",
+        "us-vehicles"
     ],
     "require": {
         "php": "~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0",
@@ -40,11 +46,22 @@
             "/Test",
             "/dev",
             "/.gitignore",
-            "/.gitattributes"
+            "/.gitattributes",
+            "/docs/github-about.json",
+            "/docs/launch-drafts.md",
+            "/docs/release-preparation.md",
+            "/docs/website-customer-garage.patch"
         ]
     },
-    "homepage": "https://github.com/will-wright1/magento-garage",
+    "homepage": "https://www.williamjameswright.co.uk/magento-modules/customer-garage",
+    "authors": [
+        {
+            "name": "William James Wright",
+            "homepage": "https://www.williamjameswright.co.uk"
+        }
+    ],
     "support": {
+        "docs": "https://github.com/will-wright1/magento-garage/blob/main/docs/merchant-guide.md",
         "issues": "https://github.com/will-wright1/magento-garage/issues",
         "source": "https://github.com/will-wright1/magento-garage"
     }

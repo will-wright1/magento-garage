@@ -5,3 +5,7 @@
 /dev export-ignore
 /.gitignore export-ignore
 /.gitattributes export-ignore
+/docs/github-about.json export-ignore
+/docs/launch-drafts.md export-ignore
+/docs/release-preparation.md export-ignore
+/docs/website-customer-garage.patch export-ignore

@@ -9,5 +9,12 @@
             <field id="plate_requirement" translate="label comment" type="select" sortOrder="30" showInDefault="1" showInWebsite="1" showInStore="1"><label>Plate entry</label><source_model>AutomotiveGaragePlateOptions</source_model><comment>Auto follows the issuing country, independently of the vehicle specification market.</comment></field>
             <field id="badge_style" translate="label" type="select" sortOrder="40" showInDefault="1" showInWebsite="1" showInStore="1"><label>Registration badge style</label><source_model>AutomotiveGarageBadgeOptions</source_model></field>
         </group>
+        <group id="support" translate="label" sortOrder="90" showInDefault="1" showInWebsite="0" showInStore="0">
+            <label>Registration and direct support</label>
+            <field id="links" translate="label" type="label" sortOrder="10" showInDefault="1" showInWebsite="0" showInStore="0">
+                <label>William James Wright</label>
+                <frontend_model>Automotive\Garage\Block\Adminhtml\System\Config\Support</frontend_model>
+            </field>
+        </group>
     </section></system>
 </config>

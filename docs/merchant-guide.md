@@ -1,5 +1,7 @@
 # Garage administration and product fitment
 
+Built by [William James Wright](https://www.williamjameswright.co.uk). See [registration, direct support and updates](support.md) for the shared Admin/website route and its current deployment status. Registration does not gate package downloads or normal module operation; the proprietary licence remains unchanged.
+
 ## Manage customer garages
 
 Use **Customers → Customer Garages** for the cross-customer saved-vehicle list. Search names, email addresses, plate text, makes, models and nicknames; narrow results by website or specification market. The list uses 50-row SQL pagination and does not include full VINs. It lists saved vehicles, so customers with an empty garage will not appear. Open those customers using their numeric customer ID or **Customers → All Customers → Edit → Customer Garage**.

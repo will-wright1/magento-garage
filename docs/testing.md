@@ -1,5 +1,14 @@
 # Validation and release checks
 
+## Branding and registration release — 29 November 2026
+
+- `0.1.0-beta.3` adds the William James Wright guide and registration links.
+- 47 standalone PHP tests, 13 selector JavaScript tests, strict Composer validation and 19 Magento XML schema checks pass. Magento Open Source 2.4.9 DI compilation passes after adding the Admin support field.
+- Eight read-only branding runtime checks pass with real Magento services: support field rendering, fallback website links, outbound-query privacy, config structure, optional shared-screen links, ACL denial and the shared registry's handling of a disabled Garage module through `FullModuleList`. Repeat with `php -d memory_limit=2G dev/brand-smoke.php /path/to/magento --disposable /path/to/confirm-delete-actions` after copying the module into that disposable application.
+- A fresh Composer home fetched the exact published `0.1.0-beta.2` from Packagist using `create-project --no-install --no-scripts --no-plugins --prefer-dist`. No extra module repository configuration was supplied. This verifies distribution/download, not a clean full Magento dependency installation or an upgrade of a production store.
+- The website's 22 tests pass, including the new Garage/multiple-module request with a fake mail transport, required support description, optional store URL and legacy version links. TypeScript, build/prerender and SEO checks pass. Browser checks show Garage at `0.1.0-beta.2` / 10 November, its proprietary licence and pinned Composer command; the shared form prefills Garage plus Confirm Delete Actions, and the old detail-page version link still works.
+- Local runtime evidence remains Magento Open Source 2.4.9 / PHP 8.5.9 / MariaDB 11.8 / OpenSearch 3.2; this preparation does not expand the runtime compatibility claim. Frontend/browser website verification uses the local Vite/React build. No live form submission, email delivery or inbox receipt was tested.
+
 ## Customer administration verified on 10 November 2026
 
 - 45 standalone PHP tests pass. All 19 module XML files validate against Magento 2.4.9 schemas. Composer metadata and PHP/template syntax validation pass; Magento DI compilation passes.

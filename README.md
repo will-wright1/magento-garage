@@ -1,5 +1,7 @@
 # Magento Customer Garage
 
+Built by William James Wright. [Customer Garage setup guide](https://www.williamjameswright.co.uk/magento-modules/customer-garage) · [Merchant guide](docs/merchant-guide.md) · [Public issues](https://github.com/will-wright1/magento-garage/issues).
+
 A standalone Magento 2 module with customer garages, structured vehicle selection, merchant-managed product fitment, and vehicle-specific shopping results. Customers can save multiple vehicles, edit or remove them, select a vehicle and set a default.
 
 **Beta release:** intended for staging evaluation. Complete the [target-store acceptance checks](docs/testing.md#target-store-acceptance-checks) before deploying to a live merchant store.
@@ -20,13 +22,25 @@ UK and US specification markets are supported. Plate and VIN entry remain manual
 From the Magento root:
 
 ```sh
-composer require will-wright1/module-garage:0.1.0-beta.2
+composer require will-wright1/module-garage:0.1.0-beta.3
 bin/magento module:enable Automotive_Garage
 bin/magento setup:upgrade
 bin/magento cache:clean
 ```
 
 For an existing Composer installation, the same `composer require` command upgrades the module. Follow the store's usual DI compilation and static-content deployment process. Review the [admin role setup](docs/merchant-guide.md#manage-customer-garages) after upgrading.
+
+The published package resolves through Packagist with no additional module repository configuration. Magento itself still needs its normal Composer repositories, dependencies and credentials. Install on staging first, then run the deployment commands appropriate to the store, for example:
+
+```sh
+bin/magento setup:di:compile
+bin/magento setup:static-content:deploy en_GB en_US
+bin/magento cache:clean
+```
+
+Deploy the locales actually used by the store. For a manual `app/code` installation, update that copy instead of adding a second Composer installation. Back up the database and code before an upgrade; retain the schema whitelist when deploying.
+
+**Verification scope:** Magento Open Source 2.4.9 with PHP 8.5.9, MariaDB 11.8, OpenSearch 3.2 and Luma has runtime evidence. PHP behaviour checks run across 8.2–8.5; they do not establish runtime support for every Magento/PHP combination. Adobe Commerce, Hyvä, other Magento versions and production caching still need target-store acceptance testing. See [the validation record](docs/testing.md).
 
 ## Install for development
 
@@ -125,6 +139,16 @@ The standalone PHP tests use persistence doubles and evaluate the production acc
 
 ## Beta distribution
 
-The current beta is `0.1.0-beta.2`, available on [Packagist](https://packagist.org/packages/will-wright1/module-garage). Use the Composer instructions above to install or upgrade.
+The current beta is `0.1.0-beta.3`, available on [Packagist](https://packagist.org/packages/will-wright1/module-garage). Use the Composer instructions above to install or upgrade.
 
 Complete the target-store acceptance checks before a live deployment. A Packagist listing distributes Composer metadata; it does not grant permissions beyond the proprietary licence. Follow your normal DI compilation and static-content deployment steps.
+
+## Registration, direct support and updates
+
+Package downloads, installation and normal module operation have no registration or activation gate. The proprietary [licence](LICENSE) still applies; registration does not grant additional software rights.
+
+For direct setup and compatibility support, [open the shared support form](https://www.williamjameswright.co.uk/magento-modules?module=customer-garage%400.1.0-beta.3&purpose=support#register-modules). Registration is required for this direct service. You can register with your first support request, or use the email you registered previously. Email is required, store URL is optional, and support requests need a description. Do not send Admin URLs, credentials, plates, VINs or customer details.
+
+In Garage, open **Stores → Configuration → Catalog → Customer Garage → Registration and direct support** in Default Config. Confirm Delete Actions 1.3.1 also lists Garage under **Stores → Configuration → William James Wright → Module Registration**. If the shared Admin screen is unavailable, use the website form directly.
+
+The form sends details only when you submit it. Registration and support requests reach William through the existing website email service. William replies by email. Future updates are published as GitHub tags and Packagist versions; merchants review release notes and deploy through Composer. [Public bug reports](https://github.com/will-wright1/magento-garage/issues) remain available without registration. See [support details](docs/support.md).

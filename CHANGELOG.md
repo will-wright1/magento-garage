@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.0-beta.3 — 2026-11-29
+
+- Added William James Wright author credit, the Customer Garage guide as the package homepage, and new package keywords.
+- Added module registration and direct support links to Garage configuration. Merchants can request help through the shared website form, including when Garage is disabled.
+- Confirm Delete Actions 1.3.1 lists Garage in the shared Admin registration screen.
+- Updated Composer installation, compatibility and support documentation.
+
 ## 0.1.0-beta.2 — 2026-11-10
 
 - Customer Garages admin search with website/market filters and SQL pagination.
